@@ -1,4 +1,4 @@
-FROM alpine:3.24
+FROM alpine:3.25
 # NOTE: Package versions pinned for Alpine 3.24
 # When Alpine version is updated above, review package versions for compatibility
 # renovate: datasource=repology depName=ca-certificates versioning=loose
